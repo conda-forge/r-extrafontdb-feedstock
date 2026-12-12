@@ -3,7 +3,7 @@
 
 package:
   name: r-extrafontdb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 81d8394172978ee1e3ddc6124bbc480d52ec0f9423ddf19ecd915da2adabc3ef
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
